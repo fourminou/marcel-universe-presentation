@@ -1,10 +1,10 @@
 # Marcel Universe
 
-*Un univers en construction.*
+*A universe under construction.*
 
-Marcel Universe est un projet de jeu indépendant en cours de développement. Voici un aperçu de son univers et de ses combats, sans en dévoiler tous les secrets.
+Marcel Universe is an independent game project in development. Here is a glimpse of its universe and its battles, without revealing all its secrets.
 
-## Aperçus
+## Previews
 
 ### Marcel
 
@@ -12,8 +12,8 @@ Marcel Universe est un projet de jeu indépendant en cours de développement. Vo
 
 ### Nova
 
-<p align="center"><img src="Nova-apercu.jpg" alt="Nova"></p>p>
+<p align="center"><img src="Nova-apercu.jpg" alt="Nova"></p>
 
-## Le créateur
+## The creator
 
-Ingénieur mécanique et développeur de jeux indépendant, je construis Marcel Universe au fil de son développement.
+As a mechanical engineer and independent game developer, I am building Marcel Universe as it evolves.
